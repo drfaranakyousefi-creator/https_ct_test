@@ -1,0 +1,7 @@
+torch>=2.0
+pandas>=1.5
+numpy>=1.23
+matplotlib>=3.7
+scipy>=1.10
+wfdb==6.1.0
+vitaldb==1.7.2
